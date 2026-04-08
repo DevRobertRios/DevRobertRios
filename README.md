@@ -1,16 +1,18 @@
-## Hi there 👋
+¡Hola! Soy Roberto Gael Rios 👋
+🚀 Backend Developer | Ingeniería Informática @ CUCEI
+Me especializo en el desarrollo de APIs y arquitecturas de microservicios. Mi objetivo es construir software eficiente, limpio y fácil de mantener.
 
-<!--
-**DevRobertRios/DevRobertRios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Lenguajes y Herramientas: Python (Django, FastAPI), JavaScript (Vue.js), PHP y SQL.
 
-Here are some ideas to get you started:
+⚙️ Infraestructura: Conocimientos en fundamentos de redes TCP/IP y gestión de servicios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Gestión: Aplicación de metodologías ágiles y planeación estratégica en proyectos de software.
+
+📂 Proyectos Principales
+[Análisis Biomédico]: Sistema de procesamiento de imágenes con microservicios en FastAPI y backend en Django.
+[E-commerce Abarrotera]: Gestión completa de inventarios y ventas con arquitectura cliente-servidor.
+
+📫 Contacto:
+LinkedIn: linkedin.com/in/robertorios-ag
+
+Email: roberto.rios.ing@gmail.com
